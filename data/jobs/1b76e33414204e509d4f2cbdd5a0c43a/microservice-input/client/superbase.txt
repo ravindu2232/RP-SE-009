@@ -1,0 +1,7 @@
+REDACTED_CREDENTIAL
+https://vithtsgezrgobdyloldb.supabase.co
+
+
+client id --> REDACTED_CREDENTIAL
+
+client secret--> REDACTED_CREDENTIAL
